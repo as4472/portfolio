@@ -17,21 +17,21 @@ One or two sentences: what you are studying, and what you are looking for next.
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  *Bachelor of Science in Mechanical Engineering*  
+  Graduation: May, 2029
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
+- **Software:** Autodesk Fusion 360, SolidWorks,  
 - **Programming:** Python, MATLAB  
 - **Tools:** 3D Printing, Laser Cutting  
 
 ---
 
 ## Projects
-- **Project title**:  
-  *One line about what it was*  
+- **Automobile Air-Condition System**:  
+  *Determined changes when refrigerant was changed*  
   - What you did  
   - What came of it  
 
@@ -51,7 +51,10 @@ One or two sentences: what you are studying, and what you are looking for next.
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+- Member of a Pi Beta Phi
+- Sound Engineer for Cornell Media Guild
+- Member of Inclusive Innovation subteam of Engineers for a Sustainable World Poject Team
+- President of Cornell's Mountain Bike Club 
 
 ---
 

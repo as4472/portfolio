@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am a second year student Mechanical Engineering student at Cornell University. I am looking for a 2027 summer internship and would like to gain hands on experience working on engineering projects.
