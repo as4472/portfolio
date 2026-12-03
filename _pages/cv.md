@@ -11,7 +11,7 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+Studying Mechanical Engineering
 
 ---
 
@@ -23,7 +23,7 @@ One or two sentences: what you are studying, and what you are looking for next.
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks,  
+- **Software:** Autodesk Fusion 360, SolidWorks
 - **Programming:** Python, MATLAB  
 - **Tools:** 3D Printing, Laser Cutting  
 

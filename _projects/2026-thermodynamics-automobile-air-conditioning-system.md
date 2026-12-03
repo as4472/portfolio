@@ -2,8 +2,6 @@
 layout: project
 title: Automobile Air-Conditioning System
 description: Determine changes when refrigerant is changed
-image: /assets/images/Portfolio Project.pdf
-imagealt: Written out solutions and tables
 ---
 
 
@@ -16,3 +14,6 @@ performance of the replacement system.
 The purpose is to determine what changes when the refrigerant is changed, even though the
 required cooling service remains the same.
 
+Here is my hand written work
+![Handwritten calculations for the automobile air-conditioning system]({{ "/assets/images/MAEwork1.jpeg" | relative_url }})
+![Additional handwritten calculations for the automobile air-conditioning system]({{ "/assets/images/MAEwork2.jpeg" | relative_url }})
